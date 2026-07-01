@@ -1,0 +1,4 @@
+dataset,rows,columns,missing_cells,duplicate_rows,numeric_columns,categorical_columns
+Math,395,33,0,0,16,17
+Portuguese,649,33,0,0,16,17
+Overlap,382,53,0,0,29,24

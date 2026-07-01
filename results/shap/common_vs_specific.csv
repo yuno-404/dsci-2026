@@ -1,0 +1,10 @@
+common,math_specific,por_specific
+Fedu,G1_por,Fjob_services
+Medu,G2_por,G1_mat
+Mjob_teacher,Mjob_other,G2_mat
+address_U,Mjob_services,Pstatus_T
+age,internet_yes,famsize_LE3
+nursery_yes,reason_other,school_MS
+reason_home,,
+reason_reputation,,
+sex_M,,
